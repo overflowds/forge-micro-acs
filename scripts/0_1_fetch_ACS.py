@@ -22,9 +22,9 @@ import pyarrow as pa
 import pyarrow.parquet as pq
 
 # Directory Paths
-current_directory = Path.cwd()
-input_dir = current_directory.parent / 'spec'
-output_dir = current_directory.parent / 'data'
+repo_root = Path(__file__).resolve().parents[1]
+input_dir = repo_root / 'specs'
+output_dir = repo_root / 'data'
 output_dir.mkdir(parents=True, exist_ok=True)
 
 data_source = 'ACS'

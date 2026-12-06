@@ -12,17 +12,16 @@ from pathlib import Path
 import pandas as pd
 
 
-current_directory = Path.cwd()
-input_dir = current_directory.parent.parent / "1_fetch/data"
-output_dir = current_directory.parent / "data"
-spec_dir = Path(__file__).resolve().parents[1] / "specs"
+repo_root = Path(__file__).resolve().parents[1]
+data_dir = repo_root / "data"
+spec_dir = repo_root / "specs"
 
 vintage = 2024
 record_type = "PERSON"
 vintage_short = str(vintage)[-4:]
 
-input_file = input_dir / f"FETCH_ACS_1YR_{vintage}_US_{record_type}.parquet"
-output_file = output_dir / f"ORGANIZE_ACS_1YR_{vintage}_US_{record_type}.parquet"
+input_file = data_dir / f"FETCH_ACS_1YR_{vintage}_US_{record_type}.parquet"
+output_file = data_dir / f"ORGANIZE_ACS_1YR_{vintage}_US_{record_type}.parquet"
 
 
 
@@ -112,6 +111,6 @@ for recode_variable, recode_spec in spec.groupby(
     
     
 
-output_dir.mkdir(parents=True, exist_ok=True)
+data_dir.mkdir(parents=True, exist_ok=True)
 df.to_parquet(output_file, index=False, compression="zstd")
 print(f"Created {output_file}")

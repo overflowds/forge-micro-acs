@@ -15,7 +15,7 @@ import pandas as pd
 current_directory = Path.cwd()
 input_dir = current_directory.parent.parent / "1_fetch/data"
 output_dir = current_directory.parent / "data"
-spec_dir = current_directory.parent / "spec"
+spec_dir = Path(__file__).resolve().parents[1] / "specs"
 
 vintage = 2024
 record_type = "PERSON"

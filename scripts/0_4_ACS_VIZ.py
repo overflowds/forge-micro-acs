@@ -2,7 +2,7 @@
 """Export labeled 2024 ACS person and housing microdata for visualization.
 
 Created on Wed Aug 5 15:19:24 2026
-@author: sawye312
+@author: chasesaw
 """
 
 from pathlib import Path

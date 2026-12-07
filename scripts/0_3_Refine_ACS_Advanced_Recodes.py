@@ -6,58 +6,44 @@ Created on Wed Aug  5 11:59:34 2026
 """
 
 from pathlib import Path
+from tempfile import TemporaryDirectory
+
 import pandas as pd
-import numpy as np
 
 
-current_directory = Path.cwd()
-input_dir = current_directory.parent.parent / "2_organize/data"
-output_dir = current_directory.parent / "data"
-
+repo_root = Path(__file__).resolve().parents[1]
+data_dir = repo_root / "data"
 vintage = 2024
-vintage_short = str(vintage)[-4:]
+input_file = data_dir / f"ORGANIZE_ACS_1YR_{vintage}_US_PERSON.parquet"
+output_file = data_dir / f"REFINE_ACS_1YR_{vintage}_US_PERSON.parquet"
 
-input_file = input_dir /  f"ORGANIZE_ACS_{vintage}.csv"
-output_file = output_dir / f"REFINE_ACS_{vintage}.csv"
+df = pd.read_parquet(input_file)
 
+# AGEP is reported in whole years, from 0 through 99 in the 2024 ACS.
+age = pd.to_numeric(df["AGEP"], errors="coerce")
+whole_years = age.where(age.eq(age.round()))
+age_group = pd.cut(
+    whole_years,
+    bins=[0, 18, 30, 40, 50, 60, 70, 80, 100],
+    right=False,
+    labels=False,
+)
+df["HTOPS_AGE"] = age_group.fillna(-998).astype("int64")
+df["HTOPS_AGE_Label"] = df["HTOPS_AGE"].map({
+    0: "Under 18",
+    1: "18 to 29",
+    2: "30 to 39",
+    3: "40 to 49",
+    4: "50 to 59",
+    5: "60 to 69",
+    6: "70 to 79",
+    7: "80 and over",
+    -998: "ERROR",
+})
 
-
-# Read the HTOPS organize file.
-df = pd.read_csv(input_file, dtype=object)
-df_head = df.head()
-
-#These are the advanced hard coded recodes needed for certain topics in the ACS File.
-
-
-#AGE BINS
-
-df["AGEP"] = pd.to_numeric(df["AGEP"], errors="coerce")
-
-conditions = [
-         (df["AGEP"].astype(int) < 30),
-         (df["AGEP"].astype(int) <40 ),
-         (df["AGEP"].astype(int) < 50),
-         (df["AGEP"].astype(int) < 60),
-         (df["AGEP"].astype(int) < 70),
-         (df["AGEP"].astype(int) < 80),
-         (df["AGEP"].astype(int) >= 80)]
-values = [1,2,3,4,5,6,7]
-
-df['HTOPS_AGE'] = np.select(conditions, values, default=-998)
-
-conditions = [
-         (df["AGEP"].astype(int) < 30),
-         (df["AGEP"].astype(int) <40 ),
-         (df["AGEP"].astype(int) < 50),
-         (df["AGEP"].astype(int) < 60),
-         (df["AGEP"].astype(int) < 70),
-         (df["AGEP"].astype(int) < 80),
-         (df["AGEP"].astype(int) >= 80)]
-values = ['Under 30','30 to 39','40 to 49','50 to 59','60 to 69','70 to 79','80 and over']
-
-df['HTOPS_AGE_Label'] = np.select(conditions, values, default="ERROR")
-
-output_dir.mkdir(parents=True, exist_ok=True)
-df.to_csv(output_file, index=False)
+with TemporaryDirectory(dir=data_dir) as temp_dir:
+    temp_file = Path(temp_dir) / output_file.name
+    df.to_parquet(temp_file, index=False, compression="zstd")
+    temp_file.replace(output_file)
 
 print(f"Created {output_file}")

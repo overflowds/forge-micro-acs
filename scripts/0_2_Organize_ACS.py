@@ -2,7 +2,7 @@
 """
 Created on Wed Aug  5 10:05:49 2026
 
-@author: sawye312
+@author: chasesaw
 """
 
 """Clean ACS categorical variables using the shared multi-survey spec."""

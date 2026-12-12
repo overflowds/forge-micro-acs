@@ -1,0 +1,624 @@
+﻿data_source,vintage,record_type,concept,source_variable,source_value,source_label,recode_variable,recode_value,recode_label
+HTOPS,202605,,Sex,ESEX,1,Male,SEX,1,Male
+HTOPS,202605,,Sex,ESEX,2,Female,SEX,2,Female
+HTOPS,202605,,Educational Attainment,REDUC,1,Less than grade school,EDUC_ATTAIN,1,Less than High School Diploma or Eq.
+HTOPS,202605,,Educational Attainment,REDUC,2,Less than high school diploma,EDUC_ATTAIN,1,Less than High School Diploma or Eq.
+HTOPS,202605,,Educational Attainment,REDUC,3,High school graduate or equivalent,EDUC_ATTAIN,2,High School Diploma or Eq. 
+HTOPS,202605,,Educational Attainment,REDUC,4,"Some college, no degree",EDUC_ATTAIN,3,Some College or Associate Degree
+HTOPS,202605,,Educational Attainment,REDUC,5,Associate's degree,EDUC_ATTAIN,3,Some College or Associate Degree
+HTOPS,202605,,Educational Attainment,REDUC,6,Bachelor's degree,EDUC_ATTAIN,4,Bachelor's Degree
+HTOPS,202605,,Educational Attainment,REDUC,7,Graduate degree,EDUC_ATTAIN,5,Graduate degree
+HTOPS,202605,,REGION,REGION,1,Northeast,REGION,1,Northeast
+HTOPS,202605,,REGION,REGION,2,Midwest,REGION,2,Midwest
+HTOPS,202605,,REGION,REGION,3,South,REGION,3,South
+HTOPS,202605,,REGION,REGION,4,West,REGION,4,West
+HTOPS,202605,,Worked Last Week,ANYWORK,1,Yes,WRK_LAST_WEEK,1,Yes
+HTOPS,202605,,Worked Last Week,ANYWORK,2,No,WRK_LAST_WEEK,0,No
+HTOPS,202605,,Worked Last Week,ANYWORK,-99,Did not answer,WRK_LAST_WEEK,-999,Did not answer
+HTOPS,202603,,Sex,ESEX,1,Male,SEX,1,Male
+HTOPS,202603,,Sex,ESEX,2,Female,SEX,2,Female
+HTOPS,202603,,Educational Attainment,REDUC,1,Less than grade school,EDUC_ATTAIN,1,Less than High School Diploma or Eq.
+HTOPS,202603,,Educational Attainment,REDUC,2,Less than high school diploma,EDUC_ATTAIN,1,Less than High School Diploma or Eq.
+HTOPS,202603,,Educational Attainment,REDUC,3,High school graduate or equivalent,EDUC_ATTAIN,2,High School Diploma or Eq. 
+HTOPS,202603,,Educational Attainment,REDUC,4,"Some college, no degree",EDUC_ATTAIN,3,Some College or Associate Degree
+HTOPS,202603,,Educational Attainment,REDUC,5,Associate's degree,EDUC_ATTAIN,3,Some College or Associate Degree
+HTOPS,202603,,Educational Attainment,REDUC,6,Bachelor's degree,EDUC_ATTAIN,4,Bachelor's Degree
+HTOPS,202603,,Educational Attainment,REDUC,7,Graduate degree,EDUC_ATTAIN,5,Graduate degree
+HTOPS,202603,,REGION,REGION,1,Northeast,REGION,1,Northeast
+HTOPS,202603,,REGION,REGION,2,Midwest,REGION,2,Midwest
+HTOPS,202603,,REGION,REGION,3,South,REGION,3,South
+HTOPS,202603,,REGION,REGION,4,West,REGION,4,West
+HTOPS,202603,,Worked Last Week,ANYWORK,1,Yes,WRK_LAST_WEEK,1,Yes
+HTOPS,202603,,Worked Last Week,ANYWORK,2,No,WRK_LAST_WEEK,0,No
+HTOPS,202603,,Worked Last Week,ANYWORK,-99,Did not answer,WRK_LAST_WEEK,-999,Did not answer
+HTOPS,202504,,Sex,ESEX1,1,Male,SEX,1,Male
+HTOPS,202504,,Sex,ESEX1,2,Female,SEX,2,Female
+HTOPS,202412,,Sex,ESEX1,1,Male,SEX,1,Male
+HTOPS,202412,,Sex,ESEX1,2,Female,SEX,2,Female
+HPS,202409,,Sex,EGENID_BIRTH,1,Male,SEX,1,Male
+HPS,202409,,Sex,EGENID_BIRTH,2,Female,SEX,2,Female
+CPS Basic,2026,,Sex,PESEX,1,Male,SEX,1,Male
+CPS Basic,2026,,Sex,PESEX,2,Female,SEX,2,Female
+CPS Basic,2026,,Educational Attainment,PEEDUCA,-1,Not in Universe,EDUC_ATTAIN,-999,NIU
+CPS Basic,2026,,Educational Attainment,PEEDUCA,31,Less Than 1st Grade,EDUC_ATTAIN,1,Less than High School Diploma or Eq.
+CPS Basic,2026,,Educational Attainment,PEEDUCA,32,"1st, 2nd, 3rd or 4th Grade",EDUC_ATTAIN,1,Less than High School Diploma or Eq.
+CPS Basic,2026,,Educational Attainment,PEEDUCA,33,5th or 6th Grade,EDUC_ATTAIN,1,Less than High School Diploma or Eq.
+CPS Basic,2026,,Educational Attainment,PEEDUCA,34,7th or 8th Grade,EDUC_ATTAIN,1,Less than High School Diploma or Eq.
+CPS Basic,2026,,Educational Attainment,PEEDUCA,35,9th Grade,EDUC_ATTAIN,1,Less than High School Diploma or Eq.
+CPS Basic,2026,,Educational Attainment,PEEDUCA,36,10th Grade,EDUC_ATTAIN,1,Less than High School Diploma or Eq.
+CPS Basic,2026,,Educational Attainment,PEEDUCA,37,11th Grade,EDUC_ATTAIN,1,Less than High School Diploma or Eq.
+CPS Basic,2026,,Educational Attainment,PEEDUCA,38,12th Grade No Diploma,EDUC_ATTAIN,1,Less than High School Diploma or Eq.
+CPS Basic,2026,,Educational Attainment,PEEDUCA,39,High School Grad-Diploma or Equivalent (GED),EDUC_ATTAIN,2,High School Diploma or Eq.
+CPS Basic,2026,,Educational Attainment,PEEDUCA,40,Some College but No Degree,EDUC_ATTAIN,3,Some College or Associate Degree
+CPS Basic,2026,,Educational Attainment,PEEDUCA,41,Associate Degree-Occupational/Vocational,EDUC_ATTAIN,3,Some College or Associate Degree
+CPS Basic,2026,,Educational Attainment,PEEDUCA,42,Associate Degree-Academic Program,EDUC_ATTAIN,3,Some College or Associate Degree
+CPS Basic,2026,,Educational Attainment,PEEDUCA,43,Bachelor's Degree,EDUC_ATTAIN,4,Bachelor's Degree
+CPS Basic,2026,,Educational Attainment,PEEDUCA,44,Master's Degree,EDUC_ATTAIN,5,Graduate degree
+CPS Basic,2026,,Educational Attainment,PEEDUCA,45,Professional School Degree,EDUC_ATTAIN,5,Graduate degree
+CPS Basic,2026,,Educational Attainment,PEEDUCA,46,Doctorate Degree,EDUC_ATTAIN,5,Graduate degree
+CPS Basic,2026,,REGION,REGION,1,Northeast,REGION,1,Northeast
+CPS Basic,2026,,REGION,REGION,2,Midwest,REGION,2,Midwest
+CPS Basic,2026,,REGION,REGION,3,South,REGION,3,South
+CPS Basic,2026,,REGION,REGION,4,West,REGION,4,West
+ACS,2024,PERSON,Sex,SEX,1,Male,SEX,1,Male
+ACS,2024,PERSON,Sex,SEX,2,Female,SEX,2,Female
+SIPP,2024,,Sex,ESEX,1,Male,SEX,1,Male
+SIPP,2024,,Sex,ESEX,2,Female,SEX,2,Female
+ACS,2024,PERSON,Educational Attainment,SCHL,,N/A (less than 3 years old),EDUC_ATTAIN,0,NIU
+ACS,2024,PERSON,Educational Attainment,SCHL,1,No schooling completed,EDUC_ATTAIN,1,Less than High School Diploma or Eq.
+ACS,2024,PERSON,Educational Attainment,SCHL,2,"Nursery school, preschool",EDUC_ATTAIN,1,Less than High School Diploma or Eq.
+ACS,2024,PERSON,Educational Attainment,SCHL,3,Kindergarten,EDUC_ATTAIN,1,Less than High School Diploma or Eq.
+ACS,2024,PERSON,Educational Attainment,SCHL,4,Grade 1,EDUC_ATTAIN,1,Less than High School Diploma or Eq.
+ACS,2024,PERSON,Educational Attainment,SCHL,5,Grade 2,EDUC_ATTAIN,1,Less than High School Diploma or Eq.
+ACS,2024,PERSON,Educational Attainment,SCHL,6,Grade 3,EDUC_ATTAIN,1,Less than High School Diploma or Eq.
+ACS,2024,PERSON,Educational Attainment,SCHL,7,Grade 4,EDUC_ATTAIN,1,Less than High School Diploma or Eq.
+ACS,2024,PERSON,Educational Attainment,SCHL,8,Grade 5,EDUC_ATTAIN,1,Less than High School Diploma or Eq.
+ACS,2024,PERSON,Educational Attainment,SCHL,9,Grade 6,EDUC_ATTAIN,1,Less than High School Diploma or Eq.
+ACS,2024,PERSON,Educational Attainment,SCHL,10,Grade 7,EDUC_ATTAIN,1,Less than High School Diploma or Eq.
+ACS,2024,PERSON,Educational Attainment,SCHL,11,Grade 8,EDUC_ATTAIN,1,Less than High School Diploma or Eq.
+ACS,2024,PERSON,Educational Attainment,SCHL,12,Grade 9,EDUC_ATTAIN,1,Less than High School Diploma or Eq.
+ACS,2024,PERSON,Educational Attainment,SCHL,13,Grade 10,EDUC_ATTAIN,1,Less than High School Diploma or Eq.
+ACS,2024,PERSON,Educational Attainment,SCHL,14,Grade 11,EDUC_ATTAIN,1,Less than High School Diploma or Eq.
+ACS,2024,PERSON,Educational Attainment,SCHL,15,12th grade - no diploma,EDUC_ATTAIN,1,Less than High School Diploma or Eq.
+ACS,2024,PERSON,Educational Attainment,SCHL,16,Regular high school diploma,EDUC_ATTAIN,2,High School Diploma or Eq. 
+ACS,2024,PERSON,Educational Attainment,SCHL,17,GED or alternative credential,EDUC_ATTAIN,2,High School Diploma or Eq. 
+ACS,2024,PERSON,Educational Attainment,SCHL,18,"Some college, but less than 1 year",EDUC_ATTAIN,3,Some College or Associate Degree
+ACS,2024,PERSON,Educational Attainment,SCHL,19,"1 or more years of college credit, no degree",EDUC_ATTAIN,3,Some College or Associate Degree
+ACS,2024,PERSON,Educational Attainment,SCHL,20,Associate's degree,EDUC_ATTAIN,3,Some College or Associate Degree
+ACS,2024,PERSON,Educational Attainment,SCHL,21,Bachelor's degree,EDUC_ATTAIN,4,Bachelor's Degree
+ACS,2024,PERSON,Educational Attainment,SCHL,22,Master's degree,EDUC_ATTAIN,5,Graduate degree
+ACS,2024,PERSON,Educational Attainment,SCHL,23,Professional degree beyond a bachelor's degree,EDUC_ATTAIN,5,Graduate degree
+ACS,2024,PERSON,Educational Attainment,SCHL,24,Doctorate degree,EDUC_ATTAIN,5,Graduate degree
+SIPP,2024,,Educational Attainment,EEDUC,-9,NA or Missing,EDUC_ATTAIN,-9,Missing
+SIPP,2024,,Educational Attainment,EEDUC,31,Less than 1st grade,EDUC_ATTAIN,1,Less than High School Diploma or Eq.
+SIPP,2024,,Educational Attainment,EEDUC,32,"1st, 2nd, 3rd or 4th grade",EDUC_ATTAIN,1,Less than High School Diploma or Eq.
+SIPP,2024,,Educational Attainment,EEDUC,33,5th or 6th grade,EDUC_ATTAIN,1,Less than High School Diploma or Eq.
+SIPP,2024,,Educational Attainment,EEDUC,34,7th or 8th grade,EDUC_ATTAIN,1,Less than High School Diploma or Eq.
+SIPP,2024,,Educational Attainment,EEDUC,35,9th grade,EDUC_ATTAIN,1,Less than High School Diploma or Eq.
+SIPP,2024,,Educational Attainment,EEDUC,36,10th grade,EDUC_ATTAIN,1,Less than High School Diploma or Eq.
+SIPP,2024,,Educational Attainment,EEDUC,37,11th grade,EDUC_ATTAIN,1,Less than High School Diploma or Eq.
+SIPP,2024,,Educational Attainment,EEDUC,38,"12th grade, no diploma",EDUC_ATTAIN,1,Less than High School Diploma or Eq.
+SIPP,2024,,Educational Attainment,EEDUC,39,High School Graduate (diploma or GED or equivalent),EDUC_ATTAIN,2,High School Diploma or Eq.
+SIPP,2024,,Educational Attainment,EEDUC,40,"Some college credit, but less than 1 year (regular Jr.coll./coll./univ.)",EDUC_ATTAIN,3,Some College or Associate Degree
+SIPP,2024,,Educational Attainment,EEDUC,41,"1 or more years of college, no degree (regular Jr.coll./coll./univ.)",EDUC_ATTAIN,3,Some College or Associate Degree
+SIPP,2024,,Educational Attainment,EEDUC,42,Associate's degree (2-year college),EDUC_ATTAIN,3,Some College or Associate Degree
+SIPP,2024,,Educational Attainment,EEDUC,43,"Bachelor's degree (for example: BA, AB, BS)",EDUC_ATTAIN,4,Bachelor's Degree
+SIPP,2024,,Educational Attainment,EEDUC,44,"Master's degree (for example: MA, MS, MBA, MSW)",EDUC_ATTAIN,5,Graduate degree
+SIPP,2024,,Educational Attainment,EEDUC,45,"Professional School degree (for example: MD (doctor), DDS (dentist), JD (lawyer))",EDUC_ATTAIN,5,Graduate degree
+SIPP,2024,,Educational Attainment,EEDUC,46,"Doctorate degree (for example: Ph.D., Ed.D.)",EDUC_ATTAIN,5,Graduate degree
+ACS,2024,BOTH,REGION,REGION,1,Northeast,REGION,1,Northeast
+ACS,2024,BOTH,REGION,REGION,2,Midwest,REGION,2,Midwest
+ACS,2024,BOTH,REGION,REGION,3,South,REGION,3,South
+ACS,2024,BOTH,REGION,REGION,4,West,REGION,4,West
+ACS,2024,BOTH,REGION,REGION,9,Puerto Rico,REGION,9,Puerto Rico
+SIPP,2024,,REGION,TEHC_REGION,1,Northeast,REGION,1,Northeast
+SIPP,2024,,REGION,TEHC_REGION,2,Midwest,REGION,2,Midwest
+SIPP,2024,,REGION,TEHC_REGION,3,South,REGION,3,South
+SIPP,2024,,REGION,TEHC_REGION,4,West,REGION,4,West
+SIPP,2024,,REGION,TEHC_REGION,-9,NA or Missing,REGION,-999,Missing
+ACS,2024,PERSON,Worked Last Week,WRK,1,Yes,WRK_LAST_WEEK,1,Yes
+ACS,2024,PERSON,Worked Last Week,WRK,2,No,WRK_LAST_WEEK,0,No
+ACS,2024,PERSON,Worked Last Week,WRK,,NIU,WRK_LAST_WEEK,-999,NIU
+ACS,2024,PERSON,Citizenship status,CIT,1,Born in the United States,CIT,1,Born in the United States
+ACS,2024,PERSON,Citizenship status,CIT,2,"Born in Puerto Rico, Guam, the U.S. Virgin Islands, or Northern Marianas",CIT,2,"Born in Puerto Rico, Guam, the U.S. Virgin Islands, or Northern Marianas"
+ACS,2024,PERSON,Citizenship status,CIT,3,Born abroad of U.S. citizen parent or parents,CIT,3,Born abroad of U.S. citizen parent or parents
+ACS,2024,PERSON,Citizenship status,CIT,4,U.S. citizen by naturalization,CIT,4,U.S. citizen by naturalization
+ACS,2024,PERSON,Citizenship status,CIT,5,Not a U.S. citizen,CIT,5,Not a U.S. citizen
+ACS,2024,PERSON,Citizenship status,CIT,1,Born in the United States,CIT_SIMP,1,U.S. citizen
+ACS,2024,PERSON,Citizenship status,CIT,2,"Born in Puerto Rico, Guam, the U.S. Virgin Islands, or Northern Marianas",CIT_SIMP,1,U.S. citizen
+ACS,2024,PERSON,Citizenship status,CIT,3,Born abroad of U.S. citizen parent or parents,CIT_SIMP,1,U.S. citizen
+ACS,2024,PERSON,Citizenship status,CIT,4,U.S. citizen by naturalization,CIT_SIMP,1,U.S. citizen
+ACS,2024,PERSON,Citizenship status,CIT,5,Not a U.S. citizen,CIT_SIMP,0,Not a U.S. citizen
+ACS,2024,PERSON,Disability,DIS,1,With disability,DIS,1,With disability
+ACS,2024,PERSON,Disability,DIS,2,Without disability,DIS,2,Without disability
+ACS,2024,PERSON,Recoded detailed Hispanic origin,HISP,1,Not Spanish/Hispanic/Latino,HISP_SIMP,0,Not Spanish/Hispanic/Latino
+ACS,2024,PERSON,Recoded detailed Hispanic origin,HISP,2,Mexican,HISP_SIMP,1,Spanish/Hispanic/Latino
+ACS,2024,PERSON,Recoded detailed Hispanic origin,HISP,3,Puerto Rican,HISP_SIMP,1,Spanish/Hispanic/Latino
+ACS,2024,PERSON,Recoded detailed Hispanic origin,HISP,4,Cuban,HISP_SIMP,1,Spanish/Hispanic/Latino
+ACS,2024,PERSON,Recoded detailed Hispanic origin,HISP,5,Dominican,HISP_SIMP,1,Spanish/Hispanic/Latino
+ACS,2024,PERSON,Recoded detailed Hispanic origin,HISP,6,Costa Rican,HISP_SIMP,1,Spanish/Hispanic/Latino
+ACS,2024,PERSON,Recoded detailed Hispanic origin,HISP,7,Guatemalan,HISP_SIMP,1,Spanish/Hispanic/Latino
+ACS,2024,PERSON,Recoded detailed Hispanic origin,HISP,8,Honduran,HISP_SIMP,1,Spanish/Hispanic/Latino
+ACS,2024,PERSON,Recoded detailed Hispanic origin,HISP,9,Nicaraguan,HISP_SIMP,1,Spanish/Hispanic/Latino
+ACS,2024,PERSON,Recoded detailed Hispanic origin,HISP,10,Panamanian,HISP_SIMP,1,Spanish/Hispanic/Latino
+ACS,2024,PERSON,Recoded detailed Hispanic origin,HISP,11,Salvadoran,HISP_SIMP,1,Spanish/Hispanic/Latino
+ACS,2024,PERSON,Recoded detailed Hispanic origin,HISP,12,Other Central American,HISP_SIMP,1,Spanish/Hispanic/Latino
+ACS,2024,PERSON,Recoded detailed Hispanic origin,HISP,13,Argentinean,HISP_SIMP,1,Spanish/Hispanic/Latino
+ACS,2024,PERSON,Recoded detailed Hispanic origin,HISP,14,Bolivian,HISP_SIMP,1,Spanish/Hispanic/Latino
+ACS,2024,PERSON,Recoded detailed Hispanic origin,HISP,15,Chilean,HISP_SIMP,1,Spanish/Hispanic/Latino
+ACS,2024,PERSON,Recoded detailed Hispanic origin,HISP,16,Colombian,HISP_SIMP,1,Spanish/Hispanic/Latino
+ACS,2024,PERSON,Recoded detailed Hispanic origin,HISP,17,Ecuadorian,HISP_SIMP,1,Spanish/Hispanic/Latino
+ACS,2024,PERSON,Recoded detailed Hispanic origin,HISP,18,Paraguayan,HISP_SIMP,1,Spanish/Hispanic/Latino
+ACS,2024,PERSON,Recoded detailed Hispanic origin,HISP,19,Peruvian,HISP_SIMP,1,Spanish/Hispanic/Latino
+ACS,2024,PERSON,Recoded detailed Hispanic origin,HISP,20,Uruguayan,HISP_SIMP,1,Spanish/Hispanic/Latino
+ACS,2024,PERSON,Recoded detailed Hispanic origin,HISP,21,Venezuelan,HISP_SIMP,1,Spanish/Hispanic/Latino
+ACS,2024,PERSON,Recoded detailed Hispanic origin,HISP,22,Other South American,HISP_SIMP,1,Spanish/Hispanic/Latino
+ACS,2024,PERSON,Recoded detailed Hispanic origin,HISP,23,Spaniard,HISP_SIMP,1,Spanish/Hispanic/Latino
+ACS,2024,PERSON,Recoded detailed Hispanic origin,HISP,24,All Other Spanish/Hispanic/Latino,HISP_SIMP,1,Spanish/Hispanic/Latino
+ACS,2024,PERSON,Marital status,MAR,1,Married,MAR,1,Married
+ACS,2024,PERSON,Marital status,MAR,2,Widowed,MAR,2,Widowed
+ACS,2024,PERSON,Marital status,MAR,3,Divorced,MAR,3,Divorced
+ACS,2024,PERSON,Marital status,MAR,4,Separated,MAR,4,Separated
+ACS,2024,PERSON,Marital status,MAR,5,Never married or under 15 years old,MAR,5,Never married or under 15 years old
+ACS,2024,PERSON,Employment Status Recode - CPS-ACS,ESR,1,"Civilian employed, at work",ESR_ACS_CPS_SIMP,1,Employed
+ACS,2024,PERSON,Employment Status Recode - CPS-ACS,ESR,2,"Civilian employed, with a job but not at work",ESR_ACS_CPS_SIMP,1,Employed
+ACS,2024,PERSON,Employment Status Recode - CPS-ACS,ESR,3,Unemployed,ESR_ACS_CPS_SIMP,2,Unemployed
+ACS,2024,PERSON,Employment Status Recode - CPS-ACS,ESR,4,"Armed Forces, At Work",ESR_ACS_CPS_SIMP,-999,Armed Forces
+ACS,2024,PERSON,Employment Status Recode - CPS-ACS,ESR,5,"Armed Forces, With a Job But Not At Work",ESR_ACS_CPS_SIMP,-999,Armed Forces
+ACS,2024,PERSON,Employment Status Recode - CPS-ACS,ESR,6,Not in Labor Force,ESR_ACS_CPS_SIMP,3,Not in Labor Force
+ACS,2024,PERSON,Employment Status Recode - CPS-ACS,ESR,,N/A (less than 16 years old),ESR_ACS_CPS_SIMP,-999,N/A (less than 16 years old)
+ACS,2024,PERSON,Race Recode - CPS-ACS,RAC1P,1,White alone,RACE_ACS_CPS_SIMP,1,White alone
+ACS,2024,PERSON,Race Recode - CPS-ACS,RAC1P,2,Black or African American alone,RACE_ACS_CPS_SIMP,2,Black alone
+ACS,2024,PERSON,Race Recode - CPS-ACS,RAC1P,3,American Indian alone,RACE_ACS_CPS_SIMP,3,American Indian / Alaska Native alone
+ACS,2024,PERSON,Race Recode - CPS-ACS,RAC1P,4,Alaska Native alone,RACE_ACS_CPS_SIMP,3,American Indian / Alaska Native alone
+ACS,2024,PERSON,Race Recode - CPS-ACS,RAC1P,5,"American Indian and Alaska Native tribes specified; or American Indian or Alaska Native, not specified and no other races",RACE_ACS_CPS_SIMP,3,American Indian / Alaska Native alone
+ACS,2024,PERSON,Race Recode - CPS-ACS,RAC1P,6,Asian alone,RACE_ACS_CPS_SIMP,4,Asian alone
+ACS,2024,PERSON,Race Recode - CPS-ACS,RAC1P,7,Native Hawaiian and Other Pacific Islander alone,RACE_ACS_CPS_SIMP,5,Native Hawaiian / Pacific Islander alone
+ACS,2024,PERSON,Race Recode - CPS-ACS,RAC1P,8,Some other race alone,RACE_ACS_CPS_SIMP,6,Other / Multiple races
+ACS,2024,PERSON,Race Recode - CPS-ACS,RAC1P,9,Two or More Races,RACE_ACS_CPS_SIMP,6,Other / Multiple races
+ACS,2024,PERSON,Relationship to Householder Recode - CPS-ACS,RELSHIPP,20,Reference person,RELSHIPP_ACS_CPS_SIMP,1,Reference person
+ACS,2024,PERSON,Relationship to Householder Recode - CPS-ACS,RELSHIPP,21,Opposite-sex husband/wife/spouse,RELSHIPP_ACS_CPS_SIMP,2,Spouse
+ACS,2024,PERSON,Relationship to Householder Recode - CPS-ACS,RELSHIPP,22,Opposite-sex unmarried partner,RELSHIPP_ACS_CPS_SIMP,3,Unmarried partner
+ACS,2024,PERSON,Relationship to Householder Recode - CPS-ACS,RELSHIPP,23,Same-sex husband/wife/spouse,RELSHIPP_ACS_CPS_SIMP,2,Spouse
+ACS,2024,PERSON,Relationship to Householder Recode - CPS-ACS,RELSHIPP,24,Same-sex unmarried partner,RELSHIPP_ACS_CPS_SIMP,3,Unmarried partner
+ACS,2024,PERSON,Relationship to Householder Recode - CPS-ACS,RELSHIPP,25,Biological son or daughter,RELSHIPP_ACS_CPS_SIMP,4,Child
+ACS,2024,PERSON,Relationship to Householder Recode - CPS-ACS,RELSHIPP,26,Adopted son or daughter,RELSHIPP_ACS_CPS_SIMP,4,Child
+ACS,2024,PERSON,Relationship to Householder Recode - CPS-ACS,RELSHIPP,27,Stepson or stepdaughter,RELSHIPP_ACS_CPS_SIMP,4,Child
+ACS,2024,PERSON,Relationship to Householder Recode - CPS-ACS,RELSHIPP,28,Brother or sister,RELSHIPP_ACS_CPS_SIMP,7,Other relative
+ACS,2024,PERSON,Relationship to Householder Recode - CPS-ACS,RELSHIPP,29,Father or mother,RELSHIPP_ACS_CPS_SIMP,6,Parent
+ACS,2024,PERSON,Relationship to Householder Recode - CPS-ACS,RELSHIPP,30,Grandchild,RELSHIPP_ACS_CPS_SIMP,5,Grandchild
+ACS,2024,PERSON,Relationship to Householder Recode - CPS-ACS,RELSHIPP,31,Parent-in-law,RELSHIPP_ACS_CPS_SIMP,7,Other relative
+ACS,2024,PERSON,Relationship to Householder Recode - CPS-ACS,RELSHIPP,32,Son-in-law or daughter-in-law,RELSHIPP_ACS_CPS_SIMP,7,Other relative
+ACS,2024,PERSON,Relationship to Householder Recode - CPS-ACS,RELSHIPP,33,Other relative,RELSHIPP_ACS_CPS_SIMP,7,Other relative
+ACS,2024,PERSON,Relationship to Householder Recode - CPS-ACS,RELSHIPP,34,Roommate or housemate,RELSHIPP_ACS_CPS_SIMP,8,Other nonrelative
+ACS,2024,PERSON,Relationship to Householder Recode - CPS-ACS,RELSHIPP,35,Foster child,RELSHIPP_ACS_CPS_SIMP,4,Child
+ACS,2024,PERSON,Relationship to Householder Recode - CPS-ACS,RELSHIPP,36,Other nonrelative,RELSHIPP_ACS_CPS_SIMP,8,Other nonrelative
+ACS,2024,PERSON,Relationship to Householder Recode - CPS-ACS,RELSHIPP,37,Institutionalized group quarters population,RELSHIPP_ACS_CPS_SIMP,-999,Group quarters / Excluded
+ACS,2024,PERSON,Relationship to Householder Recode - CPS-ACS,RELSHIPP,38,Noninstitutionalized group quarters population,RELSHIPP_ACS_CPS_SIMP,-999,Group quarters / Excluded
+ACS,2024,PERSON,Class of Worker Recode - CPS-ACS,COW,1,"Employee of a private for-profit co. or bus., or of an individual, for wages, salary, commissions",COW_ACS_CPS_SIMP,4,"Private, For Profit"
+ACS,2024,PERSON,Class of Worker Recode - CPS-ACS,COW,2,"Employee of a private not-for-profit, tax-exempt, or charitable organization",COW_ACS_CPS_SIMP,5,"Private, Nonprofit"
+ACS,2024,PERSON,Class of Worker Recode - CPS-ACS,COW,3,"Local government employee (city, county, etc.)",COW_ACS_CPS_SIMP,3,Government - Local
+ACS,2024,PERSON,Class of Worker Recode - CPS-ACS,COW,4,State government employee,COW_ACS_CPS_SIMP,2,Government - State
+ACS,2024,PERSON,Class of Worker Recode - CPS-ACS,COW,5,Federal government employee,COW_ACS_CPS_SIMP,1,Government - Federal
+ACS,2024,PERSON,Class of Worker Recode - CPS-ACS,COW,6,"Self-employed in own not incorporated business, professional practice, or farm",COW_ACS_CPS_SIMP,7,"Self-Employed, Unincorporated"
+ACS,2024,PERSON,Class of Worker Recode - CPS-ACS,COW,7,"Self-employed in own incorporated business, professional practice or farm",COW_ACS_CPS_SIMP,6,"Self-Employed, Incorporated"
+ACS,2024,PERSON,Class of Worker Recode - CPS-ACS,COW,8,Working without pay in family business or farm,COW_ACS_CPS_SIMP,8,Without Pay
+ACS,2024,PERSON,Class of Worker Recode - CPS-ACS,COW,9,Unemployed and last worked 5 years ago or earlier or never worked,COW_ACS_CPS_SIMP,-999,Not in Universe / No Applicable Class of Worker
+ACS,2024,PERSON,Class of Worker Recode - CPS-ACS,COW,,N/A (less than 16 years old/NILF who last worked more than 5 years ago or never worked),COW_ACS_CPS_SIMP,-999,Not in Universe / No Applicable Class of Worker
+ACS,2024,PERSON,Nativity Recode - CPS-ACS,NATIVITY,1,Native,NATIVITY_ACS_CPS_SIMP,1,Native
+ACS,2024,PERSON,Nativity Recode - CPS-ACS,NATIVITY,2,Foreign born,NATIVITY_ACS_CPS_SIMP,2,Foreign Born
+ACS,2024,HOUSING,Laptop/Desktop Recode - CPS-ACS,LAPTOP,1,Yes,LAPTOP_ACS_CPS_SIMP,1,Desktop or Laptop
+ACS,2024,HOUSING,Laptop/Desktop Recode - CPS-ACS,LAPTOP,2,No,LAPTOP_ACS_CPS_SIMP,2,No Desktop or Laptop
+ACS,2024,HOUSING,Laptop/Desktop Recode - CPS-ACS,LAPTOP,,N/A (GQ/vacant),LAPTOP_ACS_CPS_SIMP,-999,Not in Universe
+ACS,2024,HOUSING,Smartphone Recode - CPS-ACS,SMARTPHONE,1,Yes,SMARTPHONE_ACS_CPS_SIMP,1,Smartphone
+ACS,2024,HOUSING,Smartphone Recode - CPS-ACS,SMARTPHONE,2,No,SMARTPHONE_ACS_CPS_SIMP,2,No Smartphone
+ACS,2024,HOUSING,Smartphone Recode - CPS-ACS,SMARTPHONE,,N/A (GQ/vacant),SMARTPHONE_ACS_CPS_SIMP,-999,Not in Universe
+ACS,2024,HOUSING,Tablet Recode - CPS-ACS,TABLET,1,Yes,TABLET_ACS_CPS_SIMP,1,Tablet
+ACS,2024,HOUSING,Tablet Recode - CPS-ACS,TABLET,2,No,TABLET_ACS_CPS_SIMP,2,No Tablet
+ACS,2024,HOUSING,Tablet Recode - CPS-ACS,TABLET,,N/A (GQ/vacant),TABLET_ACS_CPS_SIMP,-999,Not in Universe
+ACS,2024,HOUSING,Internet at Home Recode - CPS-ACS,ACCESSINET,1,"Yes, by paying a cell phone company or Internet service provider",ACCESSINET_ACS_CPS_SIMP,1,Internet at Home
+ACS,2024,HOUSING,Internet at Home Recode - CPS-ACS,ACCESSINET,2,"Yes, without paying a cell phone company or Internet service provider",ACCESSINET_ACS_CPS_SIMP,1,Internet at Home
+ACS,2024,HOUSING,Internet at Home Recode - CPS-ACS,ACCESSINET,3,"No access to the Internet at this house, apartment, or mobile home",ACCESSINET_ACS_CPS_SIMP,2,No Internet at Home
+ACS,2024,HOUSING,Internet at Home Recode - CPS-ACS,ACCESSINET,,N/A (GQ/vacant),ACCESSINET_ACS_CPS_SIMP,-999,Not in Universe
+ACS,2024,HOUSING,Internet at Home Recode - CPS-ACS,ACCESSINET,8,Suppressed for data year 2024 for select PUMAs,ACCESSINET_ACS_CPS_SIMP,-999,Suppressed
+ACS,2024,BOTH,State Recode - CPS-ACS,STATE,1,Alabama,STATE,1,Alabama
+ACS,2024,BOTH,State Recode - CPS-ACS,STATE,2,Alaska,STATE,2,Alaska
+ACS,2024,BOTH,State Recode - CPS-ACS,STATE,4,Arizona,STATE,4,Arizona
+ACS,2024,BOTH,State Recode - CPS-ACS,STATE,5,Arkansas,STATE,5,Arkansas
+ACS,2024,BOTH,State Recode - CPS-ACS,STATE,6,California,STATE,6,California
+ACS,2024,BOTH,State Recode - CPS-ACS,STATE,8,Colorado,STATE,8,Colorado
+ACS,2024,BOTH,State Recode - CPS-ACS,STATE,9,Connecticut,STATE,9,Connecticut
+ACS,2024,BOTH,State Recode - CPS-ACS,STATE,10,Delaware,STATE,10,Delaware
+ACS,2024,BOTH,State Recode - CPS-ACS,STATE,11,District of Columbia,STATE,11,District of Columbia
+ACS,2024,BOTH,State Recode - CPS-ACS,STATE,12,Florida,STATE,12,Florida
+ACS,2024,BOTH,State Recode - CPS-ACS,STATE,13,Georgia,STATE,13,Georgia
+ACS,2024,BOTH,State Recode - CPS-ACS,STATE,15,Hawaii,STATE,15,Hawaii
+ACS,2024,BOTH,State Recode - CPS-ACS,STATE,16,Idaho,STATE,16,Idaho
+ACS,2024,BOTH,State Recode - CPS-ACS,STATE,17,Illinois,STATE,17,Illinois
+ACS,2024,BOTH,State Recode - CPS-ACS,STATE,18,Indiana,STATE,18,Indiana
+ACS,2024,BOTH,State Recode - CPS-ACS,STATE,19,Iowa,STATE,19,Iowa
+ACS,2024,BOTH,State Recode - CPS-ACS,STATE,20,Kansas,STATE,20,Kansas
+ACS,2024,BOTH,State Recode - CPS-ACS,STATE,21,Kentucky,STATE,21,Kentucky
+ACS,2024,BOTH,State Recode - CPS-ACS,STATE,22,Louisiana,STATE,22,Louisiana
+ACS,2024,BOTH,State Recode - CPS-ACS,STATE,23,Maine,STATE,23,Maine
+ACS,2024,BOTH,State Recode - CPS-ACS,STATE,24,Maryland,STATE,24,Maryland
+ACS,2024,BOTH,State Recode - CPS-ACS,STATE,25,Massachusetts,STATE,25,Massachusetts
+ACS,2024,BOTH,State Recode - CPS-ACS,STATE,26,Michigan,STATE,26,Michigan
+ACS,2024,BOTH,State Recode - CPS-ACS,STATE,27,Minnesota,STATE,27,Minnesota
+ACS,2024,BOTH,State Recode - CPS-ACS,STATE,28,Mississippi,STATE,28,Mississippi
+ACS,2024,BOTH,State Recode - CPS-ACS,STATE,29,Missouri,STATE,29,Missouri
+ACS,2024,BOTH,State Recode - CPS-ACS,STATE,30,Montana,STATE,30,Montana
+ACS,2024,BOTH,State Recode - CPS-ACS,STATE,31,Nebraska,STATE,31,Nebraska
+ACS,2024,BOTH,State Recode - CPS-ACS,STATE,32,Nevada,STATE,32,Nevada
+ACS,2024,BOTH,State Recode - CPS-ACS,STATE,33,New Hampshire,STATE,33,New Hampshire
+ACS,2024,BOTH,State Recode - CPS-ACS,STATE,34,New Jersey,STATE,34,New Jersey
+ACS,2024,BOTH,State Recode - CPS-ACS,STATE,35,New Mexico,STATE,35,New Mexico
+ACS,2024,BOTH,State Recode - CPS-ACS,STATE,36,New York,STATE,36,New York
+ACS,2024,BOTH,State Recode - CPS-ACS,STATE,37,North Carolina,STATE,37,North Carolina
+ACS,2024,BOTH,State Recode - CPS-ACS,STATE,38,North Dakota,STATE,38,North Dakota
+ACS,2024,BOTH,State Recode - CPS-ACS,STATE,39,Ohio,STATE,39,Ohio
+ACS,2024,BOTH,State Recode - CPS-ACS,STATE,40,Oklahoma,STATE,40,Oklahoma
+ACS,2024,BOTH,State Recode - CPS-ACS,STATE,41,Oregon,STATE,41,Oregon
+ACS,2024,BOTH,State Recode - CPS-ACS,STATE,42,Pennsylvania,STATE,42,Pennsylvania
+ACS,2024,BOTH,State Recode - CPS-ACS,STATE,44,Rhode Island,STATE,44,Rhode Island
+ACS,2024,BOTH,State Recode - CPS-ACS,STATE,45,South Carolina,STATE,45,South Carolina
+ACS,2024,BOTH,State Recode - CPS-ACS,STATE,46,South Dakota,STATE,46,South Dakota
+ACS,2024,BOTH,State Recode - CPS-ACS,STATE,47,Tennessee,STATE,47,Tennessee
+ACS,2024,BOTH,State Recode - CPS-ACS,STATE,48,Texas,STATE,48,Texas
+ACS,2024,BOTH,State Recode - CPS-ACS,STATE,49,Utah,STATE,49,Utah
+ACS,2024,BOTH,State Recode - CPS-ACS,STATE,50,Vermont,STATE,50,Vermont
+ACS,2024,BOTH,State Recode - CPS-ACS,STATE,51,Virginia,STATE,51,Virginia
+ACS,2024,BOTH,State Recode - CPS-ACS,STATE,53,Washington,STATE,53,Washington
+ACS,2024,BOTH,State Recode - CPS-ACS,STATE,54,West Virginia,STATE,54,West Virginia
+ACS,2024,BOTH,State Recode - CPS-ACS,STATE,55,Wisconsin,STATE,55,Wisconsin
+ACS,2024,BOTH,State Recode - CPS-ACS,STATE,56,Wyoming,STATE,56,Wyoming
+ACS,2024,BOTH,State Recode - CPS-ACS,STATE,72,Puerto Rico,STATE,-999,Excluded - No CPS Equivalent
+CPS-INET,2023,,Sex,PESEX,1,Male,SEX,1,Male
+CPS-INET,2023,,Sex,PESEX,2,Female,SEX,2,Female
+CPS-INET,2023,,Citizenship status,PRCITSHP,1,Born in the United States,CIT,1,Born in the United States
+CPS-INET,2023,,Citizenship status,PRCITSHP,2,"Born in Puerto Rico, Guam, the U.S. Virgin Islands, or Northern Marianas",CIT,2,"Born in Puerto Rico, Guam, the U.S. Virgin Islands, or Northern Marianas"
+CPS-INET,2023,,Citizenship status,PRCITSHP,3,Born abroad of U.S. citizen parent or parents,CIT,3,Born abroad of U.S. citizen parent or parents
+CPS-INET,2023,,Citizenship status,PRCITSHP,4,U.S. citizen by naturalization,CIT,4,U.S. citizen by naturalization
+CPS-INET,2023,,Citizenship status,PRCITSHP,5,Not a U.S. citizen,CIT,5,Not a U.S. citizen
+CPS-INET,2023,,Citizenship status,PRCITSHP,1,Born in the United States,CIT_SIMP,1,U.S. citizen
+CPS-INET,2023,,Citizenship status,PRCITSHP,2,"Born in Puerto Rico, Guam, the U.S. Virgin Islands, or Northern Marianas",CIT_SIMP,1,U.S. citizen
+CPS-INET,2023,,Citizenship status,PRCITSHP,3,Born abroad of U.S. citizen parent or parents,CIT_SIMP,1,U.S. citizen
+CPS-INET,2023,,Citizenship status,PRCITSHP,4,U.S. citizen by naturalization,CIT_SIMP,1,U.S. citizen
+CPS-INET,2023,,Citizenship status,PRCITSHP,5,Not a U.S. citizen,CIT_SIMP,0,Not a U.S. citizen
+CPS-INET,2023,,Disability,PRDISFLG,1,With disability,DIS,1,With disability
+CPS-INET,2023,,Disability,PRDISFLG,2,Without disability,DIS,2,Without disability
+CPS-INET,2023,,Tenure - CPS bins,HETENURE,1,Owner,CPS_TENURE,1,Owner
+CPS-INET,2023,,Tenure - CPS bins,HETENURE,2,"Renter, cash rent",CPS_TENURE,2,"Renter, cash rent"
+CPS-INET,2023,,Tenure - CPS bins,HETENURE,3,Occupied without cash rent,CPS_TENURE,3,Occupied without cash rent
+CPS-INET,2023,,Demographics- hispanic/non-hispanic origin,PEHSPNON,2,Non-Hispanic,HISP_SIMP,0,Not Spanish/Hispanic/Latino
+CPS-INET,2023,,Demographics- hispanic/non-hispanic origin,PEHSPNON,1,Hispanic,HISP_SIMP,1,Spanish/Hispanic/Latino
+CPS-INET,2023,,Educational Attainment,PEEDUCA,-1,Not in Universe,EDUC_ATTAIN,-999,NIU
+CPS-INET,2023,,Educational Attainment,PEEDUCA,31,Less Than 1st Grade,EDUC_ATTAIN,1,Less than High School Diploma or Eq.
+CPS-INET,2023,,Educational Attainment,PEEDUCA,32,"1st, 2nd, 3rd or 4th Grade",EDUC_ATTAIN,1,Less than High School Diploma or Eq.
+CPS-INET,2023,,Educational Attainment,PEEDUCA,33,5th or 6th Grade,EDUC_ATTAIN,1,Less than High School Diploma or Eq.
+CPS-INET,2023,,Educational Attainment,PEEDUCA,34,7th or 8th Grade,EDUC_ATTAIN,1,Less than High School Diploma or Eq.
+CPS-INET,2023,,Educational Attainment,PEEDUCA,35,9th Grade,EDUC_ATTAIN,1,Less than High School Diploma or Eq.
+CPS-INET,2023,,Educational Attainment,PEEDUCA,36,10th Grade,EDUC_ATTAIN,1,Less than High School Diploma or Eq.
+CPS-INET,2023,,Educational Attainment,PEEDUCA,37,11th Grade,EDUC_ATTAIN,1,Less than High School Diploma or Eq.
+CPS-INET,2023,,Educational Attainment,PEEDUCA,38,12th Grade No Diploma,EDUC_ATTAIN,1,Less than High School Diploma or Eq.
+CPS-INET,2023,,Educational Attainment,PEEDUCA,39,High School Grad-Diploma or Equivalent (GED),EDUC_ATTAIN,2,High School Diploma or Eq.
+CPS-INET,2023,,Educational Attainment,PEEDUCA,40,Some College but No Degree,EDUC_ATTAIN,3,Some College or Associate Degree
+CPS-INET,2023,,Educational Attainment,PEEDUCA,41,Associate Degree-Occupational/Vocational,EDUC_ATTAIN,3,Some College or Associate Degree
+CPS-INET,2023,,Educational Attainment,PEEDUCA,42,Associate Degree-Academic Program,EDUC_ATTAIN,3,Some College or Associate Degree
+CPS-INET,2023,,Educational Attainment,PEEDUCA,43,Bachelor's Degree,EDUC_ATTAIN,4,Bachelor's Degree
+CPS-INET,2023,,Educational Attainment,PEEDUCA,44,Master's Degree,EDUC_ATTAIN,5,Graduate degree
+CPS-INET,2023,,Educational Attainment,PEEDUCA,45,Professional School Degree,EDUC_ATTAIN,5,Graduate degree
+CPS-INET,2023,,Educational Attainment,PEEDUCA,46,Doctorate Degree,EDUC_ATTAIN,5,Graduate degree
+CPS-INET,2023,,Marital status,PEMARITL,1,Married - Spouse Present,MAR,1,Married
+CPS-INET,2023,,Marital status,PEMARITL,2,Married-Spouse Absent,MAR,1,Married
+CPS-INET,2023,,Marital status,PEMARITL,3,Widowed,MAR,2,Widowed
+CPS-INET,2023,,Marital status,PEMARITL,4,Divorced,MAR,3,Divorced
+CPS-INET,2023,,Marital status,PEMARITL,5,Separated,MAR,4,Separated
+CPS-INET,2023,,Marital status,PEMARITL,6,Never Married,MAR,5,Never married
+CPS-INET,2023,,Marital status,PEMARITL,-1,NIU,MAR,-999,NIU
+CPS-INET,2023,,Employment Status Recode - CPS-ACS,PEMLR,1,Employed-At Work,ESR_ACS_CPS_SIMP,1,Employed
+CPS-INET,2023,,Employment Status Recode - CPS-ACS,PEMLR,2,Employed-Absent,ESR_ACS_CPS_SIMP,1,Employed
+CPS-INET,2023,,Employment Status Recode - CPS-ACS,PEMLR,3,Unemployed-On Layoff,ESR_ACS_CPS_SIMP,2,Unemployed
+CPS-INET,2023,,Employment Status Recode - CPS-ACS,PEMLR,4,Unemployed-Looking,ESR_ACS_CPS_SIMP,2,Unemployed
+CPS-INET,2023,,Employment Status Recode - CPS-ACS,PEMLR,5,Retired-Not In Labor Force,ESR_ACS_CPS_SIMP,3,Not in Labor Force
+CPS-INET,2023,,Employment Status Recode - CPS-ACS,PEMLR,6,Disabled-Not In Labor Force,ESR_ACS_CPS_SIMP,3,Not in Labor Force
+CPS-INET,2023,,Employment Status Recode - CPS-ACS,PEMLR,7,Other-Not In Labor Force,ESR_ACS_CPS_SIMP,3,Not in Labor Force
+CPS-INET,2023,,Employment Status Recode - CPS-ACS,PEMLR,-999,Not in Universe,ESR_ACS_CPS_SIMP,-999,N/A (less than 16 years old)
+CPS-INET,2023,,Race Recode - CPS-ACS,PTDTRACE,1,White only,RACE_ACS_CPS_SIMP,1,White alone
+CPS-INET,2023,,Race Recode - CPS-ACS,PTDTRACE,2,Black only,RACE_ACS_CPS_SIMP,2,Black alone
+CPS-INET,2023,,Race Recode - CPS-ACS,PTDTRACE,3,"American Indian, Alaskan Native Only",RACE_ACS_CPS_SIMP,3,American Indian / Alaska Native alone
+CPS-INET,2023,,Race Recode - CPS-ACS,PTDTRACE,4,Asian only,RACE_ACS_CPS_SIMP,4,Asian alone
+CPS-INET,2023,,Race Recode - CPS-ACS,PTDTRACE,5,Hawaiian/Pacific Islander Only,RACE_ACS_CPS_SIMP,5,Native Hawaiian / Pacific Islander alone
+CPS-INET,2023,,Race Recode - CPS-ACS,PTDTRACE,6,White-Black,RACE_ACS_CPS_SIMP,6,Other / Multiple races
+CPS-INET,2023,,Race Recode - CPS-ACS,PTDTRACE,7,White-AI,RACE_ACS_CPS_SIMP,6,Other / Multiple races
+CPS-INET,2023,,Race Recode - CPS-ACS,PTDTRACE,8,White-Asian,RACE_ACS_CPS_SIMP,6,Other / Multiple races
+CPS-INET,2023,,Race Recode - CPS-ACS,PTDTRACE,9,White-HP,RACE_ACS_CPS_SIMP,6,Other / Multiple races
+CPS-INET,2023,,Race Recode - CPS-ACS,PTDTRACE,10,Black-AI,RACE_ACS_CPS_SIMP,6,Other / Multiple races
+CPS-INET,2023,,Race Recode - CPS-ACS,PTDTRACE,11,Black-Asian,RACE_ACS_CPS_SIMP,6,Other / Multiple races
+CPS-INET,2023,,Race Recode - CPS-ACS,PTDTRACE,12,Black-HP,RACE_ACS_CPS_SIMP,6,Other / Multiple races
+CPS-INET,2023,,Race Recode - CPS-ACS,PTDTRACE,13,AI-Asian,RACE_ACS_CPS_SIMP,6,Other / Multiple races
+CPS-INET,2023,,Race Recode - CPS-ACS,PTDTRACE,14,AI-HP,RACE_ACS_CPS_SIMP,6,Other / Multiple races
+CPS-INET,2023,,Race Recode - CPS-ACS,PTDTRACE,15,Asian-HP,RACE_ACS_CPS_SIMP,6,Other / Multiple races
+CPS-INET,2023,,Race Recode - CPS-ACS,PTDTRACE,16,W-B-AI,RACE_ACS_CPS_SIMP,6,Other / Multiple races
+CPS-INET,2023,,Race Recode - CPS-ACS,PTDTRACE,17,W-B-A,RACE_ACS_CPS_SIMP,6,Other / Multiple races
+CPS-INET,2023,,Race Recode - CPS-ACS,PTDTRACE,18,W-B-HP,RACE_ACS_CPS_SIMP,6,Other / Multiple races
+CPS-INET,2023,,Race Recode - CPS-ACS,PTDTRACE,19,W-AI-A,RACE_ACS_CPS_SIMP,6,Other / Multiple races
+CPS-INET,2023,,Race Recode - CPS-ACS,PTDTRACE,20,W-AI-HP,RACE_ACS_CPS_SIMP,6,Other / Multiple races
+CPS-INET,2023,,Race Recode - CPS-ACS,PTDTRACE,21,W-A-HP,RACE_ACS_CPS_SIMP,6,Other / Multiple races
+CPS-INET,2023,,Race Recode - CPS-ACS,PTDTRACE,22,B-AI-A,RACE_ACS_CPS_SIMP,6,Other / Multiple races
+CPS-INET,2023,,Race Recode - CPS-ACS,PTDTRACE,23,W-B-AI-A,RACE_ACS_CPS_SIMP,6,Other / Multiple races
+CPS-INET,2023,,Race Recode - CPS-ACS,PTDTRACE,24,W-AI-A-HP,RACE_ACS_CPS_SIMP,6,Other / Multiple races
+CPS-INET,2023,,Race Recode - CPS-ACS,PTDTRACE,25,Other 3 Race Combinations,RACE_ACS_CPS_SIMP,6,Other / Multiple races
+CPS-INET,2023,,Race Recode - CPS-ACS,PTDTRACE,26,Other 4 and 5 Race Combinations,RACE_ACS_CPS_SIMP,6,Other / Multiple races
+CPS-INET,2023,,Relationship to Householder Recode - CPS-ACS,PERRP,40,Reference person w/rels.,RELSHIPP_ACS_CPS_SIMP,1,Reference person
+CPS-INET,2023,,Relationship to Householder Recode - CPS-ACS,PERRP,41,Reference person w/o rels.,RELSHIPP_ACS_CPS_SIMP,1,Reference person
+CPS-INET,2023,,Relationship to Householder Recode - CPS-ACS,PERRP,42,Opposite sex spouse,RELSHIPP_ACS_CPS_SIMP,2,Spouse
+CPS-INET,2023,,Relationship to Householder Recode - CPS-ACS,PERRP,43,Opposite sex partner with relatives,RELSHIPP_ACS_CPS_SIMP,3,Unmarried partner
+CPS-INET,2023,,Relationship to Householder Recode - CPS-ACS,PERRP,44,Opposite sex partner without relatives,RELSHIPP_ACS_CPS_SIMP,3,Unmarried partner
+CPS-INET,2023,,Relationship to Householder Recode - CPS-ACS,PERRP,45,Same sex spouse,RELSHIPP_ACS_CPS_SIMP,2,Spouse
+CPS-INET,2023,,Relationship to Householder Recode - CPS-ACS,PERRP,46,Same sex partner with relatives,RELSHIPP_ACS_CPS_SIMP,3,Unmarried partner
+CPS-INET,2023,,Relationship to Householder Recode - CPS-ACS,PERRP,47,Same sex partner without relatives,RELSHIPP_ACS_CPS_SIMP,3,Unmarried partner
+CPS-INET,2023,,Relationship to Householder Recode - CPS-ACS,PERRP,48,Child,RELSHIPP_ACS_CPS_SIMP,4,Child
+CPS-INET,2023,,Relationship to Householder Recode - CPS-ACS,PERRP,49,Grandchild,RELSHIPP_ACS_CPS_SIMP,5,Grandchild
+CPS-INET,2023,,Relationship to Householder Recode - CPS-ACS,PERRP,50,Parent,RELSHIPP_ACS_CPS_SIMP,6,Parent
+CPS-INET,2023,,Relationship to Householder Recode - CPS-ACS,PERRP,51,Brother/Sister,RELSHIPP_ACS_CPS_SIMP,7,Other relative
+CPS-INET,2023,,Relationship to Householder Recode - CPS-ACS,PERRP,52,Other rel. of ref. person,RELSHIPP_ACS_CPS_SIMP,7,Other relative
+CPS-INET,2023,,Relationship to Householder Recode - CPS-ACS,PERRP,53,Foster child,RELSHIPP_ACS_CPS_SIMP,4,Child
+CPS-INET,2023,,Relationship to Householder Recode - CPS-ACS,PERRP,54,Housemate/roommate w/rels.,RELSHIPP_ACS_CPS_SIMP,8,Other nonrelative
+CPS-INET,2023,,Relationship to Householder Recode - CPS-ACS,PERRP,55,Housemate/roommate w/o rels.,RELSHIPP_ACS_CPS_SIMP,8,Other nonrelative
+CPS-INET,2023,,Relationship to Householder Recode - CPS-ACS,PERRP,56,Roomer/boarder w/rels.,RELSHIPP_ACS_CPS_SIMP,8,Other nonrelative
+CPS-INET,2023,,Relationship to Householder Recode - CPS-ACS,PERRP,57,Roomer/boarder w/out rels.,RELSHIPP_ACS_CPS_SIMP,8,Other nonrelative
+CPS-INET,2023,,Relationship to Householder Recode - CPS-ACS,PERRP,58,Nonrelative of reference person w/rels.,RELSHIPP_ACS_CPS_SIMP,8,Other nonrelative
+CPS-INET,2023,,Relationship to Householder Recode - CPS-ACS,PERRP,59,Nonrelative of reference person w/out rels.,RELSHIPP_ACS_CPS_SIMP,8,Other nonrelative
+CPS-INET,2023,,Class of Worker Recode - CPS-ACS,PEIO1COW,1,Government - Federal,COW_ACS_CPS_SIMP,1,Government - Federal
+CPS-INET,2023,,Class of Worker Recode - CPS-ACS,PEIO1COW,2,Government - State,COW_ACS_CPS_SIMP,2,Government - State
+CPS-INET,2023,,Class of Worker Recode - CPS-ACS,PEIO1COW,3,Government - Local,COW_ACS_CPS_SIMP,3,Government - Local
+CPS-INET,2023,,Class of Worker Recode - CPS-ACS,PEIO1COW,4,"Private, For Profit",COW_ACS_CPS_SIMP,4,"Private, For Profit"
+CPS-INET,2023,,Class of Worker Recode - CPS-ACS,PEIO1COW,5,"Private, Nonprofit",COW_ACS_CPS_SIMP,5,"Private, Nonprofit"
+CPS-INET,2023,,Class of Worker Recode - CPS-ACS,PEIO1COW,6,"Self-Employed, Incorporated",COW_ACS_CPS_SIMP,6,"Self-Employed, Incorporated"
+CPS-INET,2023,,Class of Worker Recode - CPS-ACS,PEIO1COW,7,"Self-Employed, Unincorporated",COW_ACS_CPS_SIMP,7,"Self-Employed, Unincorporated"
+CPS-INET,2023,,Class of Worker Recode - CPS-ACS,PEIO1COW,8,Without Pay,COW_ACS_CPS_SIMP,8,Without Pay
+CPS-INET,2023,,Class of Worker Recode - CPS-ACS,PEIO1COW,-1,Not in Universe,COW_ACS_CPS_SIMP,-999,Not in Universe / No Applicable Class of Worker
+CPS-INET,2023,,Nativity Recode - CPS-ACS,PRCITSHP,1,"Native, Born In US",NATIVITY_ACS_CPS_SIMP,1,Native
+CPS-INET,2023,,Nativity Recode - CPS-ACS,PRCITSHP,2,"Native, Born in PR or US Outlying Area",NATIVITY_ACS_CPS_SIMP,1,Native
+CPS-INET,2023,,Nativity Recode - CPS-ACS,PRCITSHP,3,"Native, Born Abroad Of US Parent(s)",NATIVITY_ACS_CPS_SIMP,1,Native
+CPS-INET,2023,,Nativity Recode - CPS-ACS,PRCITSHP,4,"Foreign Born, US Cit By Naturalization",NATIVITY_ACS_CPS_SIMP,2,Foreign Born
+CPS-INET,2023,,Nativity Recode - CPS-ACS,PRCITSHP,5,"Foreign Born, Not a US Citizen",NATIVITY_ACS_CPS_SIMP,2,Foreign Born
+CPS-INET,2023,,Desktop Computer - CPS-ACS,HEDESKTP,1,Yes,HEDESKTP,1,Desktop Computer
+CPS-INET,2023,,Desktop Computer - CPS-ACS,HEDESKTP,2,No,HEDESKTP,2,No Desktop Computer
+CPS-INET,2023,,Desktop Computer - CPS-ACS,HEDESKTP,-1,Not in Universe,HEDESKTP,-999,Not in Universe
+CPS-INET,2023,,Laptop Computer - CPS-ACS,HELAPTOP,1,Yes,HELAPTOP,1,Laptop Computer
+CPS-INET,2023,,Laptop Computer - CPS-ACS,HELAPTOP,2,No,HELAPTOP,2,No Laptop Computer
+CPS-INET,2023,,Laptop Computer - CPS-ACS,HELAPTOP,-1,Not in Universe,HELAPTOP,-999,Not in Universe
+CPS-INET,2023,,Smartphone - CPS-ACS,HEMPHONE,1,Yes,HEMPHONE,1,Smartphone
+CPS-INET,2023,,Smartphone - CPS-ACS,HEMPHONE,2,No,HEMPHONE,2,No Smartphone
+CPS-INET,2023,,Smartphone - CPS-ACS,HEMPHONE,-1,Not in universe,HEMPHONE,-999,Not in Universe
+CPS-INET,2023,,Tablet - CPS-ACS,HETABLET,1,Yes,HETABLET,1,Tablet
+CPS-INET,2023,,Tablet - CPS-ACS,HETABLET,2,No,HETABLET,2,No Tablet
+CPS-INET,2023,,Tablet - CPS-ACS,HETABLET,-1,Not in universe,HETABLET,-999,Not in Universe
+CPS-INET,2023,,Internet at Home - CPS-ACS,HEINHOME,1,Yes,HEINHOME,1,Internet at Home
+CPS-INET,2023,,Internet at Home - CPS-ACS,HEINHOME,2,No,HEINHOME,2,No Internet at Home
+CPS-INET,2023,,Internet at Home - CPS-ACS,HEINHOME,-1,Not in universe,HEINHOME,-999,Not in Universe
+CPS-INET,2023,,State Recode - CPS-ACS,GESTFIPS,1,Alabama,STATE,1,Alabama
+CPS-INET,2023,,State Recode - CPS-ACS,GESTFIPS,2,Alaska,STATE,2,Alaska
+CPS-INET,2023,,State Recode - CPS-ACS,GESTFIPS,4,Arizona,STATE,4,Arizona
+CPS-INET,2023,,State Recode - CPS-ACS,GESTFIPS,5,Arkansas,STATE,5,Arkansas
+CPS-INET,2023,,State Recode - CPS-ACS,GESTFIPS,6,California,STATE,6,California
+CPS-INET,2023,,State Recode - CPS-ACS,GESTFIPS,8,Colorado,STATE,8,Colorado
+CPS-INET,2023,,State Recode - CPS-ACS,GESTFIPS,9,Connecticut,STATE,9,Connecticut
+CPS-INET,2023,,State Recode - CPS-ACS,GESTFIPS,10,Delaware,STATE,10,Delaware
+CPS-INET,2023,,State Recode - CPS-ACS,GESTFIPS,11,District of Columbia,STATE,11,District of Columbia
+CPS-INET,2023,,State Recode - CPS-ACS,GESTFIPS,12,Florida,STATE,12,Florida
+CPS-INET,2023,,State Recode - CPS-ACS,GESTFIPS,13,Georgia,STATE,13,Georgia
+CPS-INET,2023,,State Recode - CPS-ACS,GESTFIPS,15,Hawaii,STATE,15,Hawaii
+CPS-INET,2023,,State Recode - CPS-ACS,GESTFIPS,16,Idaho,STATE,16,Idaho
+CPS-INET,2023,,State Recode - CPS-ACS,GESTFIPS,17,Illinois,STATE,17,Illinois
+CPS-INET,2023,,State Recode - CPS-ACS,GESTFIPS,18,Indiana,STATE,18,Indiana
+CPS-INET,2023,,State Recode - CPS-ACS,GESTFIPS,19,Iowa,STATE,19,Iowa
+CPS-INET,2023,,State Recode - CPS-ACS,GESTFIPS,20,Kansas,STATE,20,Kansas
+CPS-INET,2023,,State Recode - CPS-ACS,GESTFIPS,21,Kentucky,STATE,21,Kentucky
+CPS-INET,2023,,State Recode - CPS-ACS,GESTFIPS,22,Louisiana,STATE,22,Louisiana
+CPS-INET,2023,,State Recode - CPS-ACS,GESTFIPS,23,Maine,STATE,23,Maine
+CPS-INET,2023,,State Recode - CPS-ACS,GESTFIPS,24,Maryland,STATE,24,Maryland
+CPS-INET,2023,,State Recode - CPS-ACS,GESTFIPS,25,Massachusetts,STATE,25,Massachusetts
+CPS-INET,2023,,State Recode - CPS-ACS,GESTFIPS,26,Michigan,STATE,26,Michigan
+CPS-INET,2023,,State Recode - CPS-ACS,GESTFIPS,27,Minnesota,STATE,27,Minnesota
+CPS-INET,2023,,State Recode - CPS-ACS,GESTFIPS,28,Mississippi,STATE,28,Mississippi
+CPS-INET,2023,,State Recode - CPS-ACS,GESTFIPS,29,Missouri,STATE,29,Missouri
+CPS-INET,2023,,State Recode - CPS-ACS,GESTFIPS,30,Montana,STATE,30,Montana
+CPS-INET,2023,,State Recode - CPS-ACS,GESTFIPS,31,Nebraska,STATE,31,Nebraska
+CPS-INET,2023,,State Recode - CPS-ACS,GESTFIPS,32,Nevada,STATE,32,Nevada
+CPS-INET,2023,,State Recode - CPS-ACS,GESTFIPS,33,New Hampshire,STATE,33,New Hampshire
+CPS-INET,2023,,State Recode - CPS-ACS,GESTFIPS,34,New Jersey,STATE,34,New Jersey
+CPS-INET,2023,,State Recode - CPS-ACS,GESTFIPS,35,New Mexico,STATE,35,New Mexico
+CPS-INET,2023,,State Recode - CPS-ACS,GESTFIPS,36,New York,STATE,36,New York
+CPS-INET,2023,,State Recode - CPS-ACS,GESTFIPS,37,North Carolina,STATE,37,North Carolina
+CPS-INET,2023,,State Recode - CPS-ACS,GESTFIPS,38,North Dakota,STATE,38,North Dakota
+CPS-INET,2023,,State Recode - CPS-ACS,GESTFIPS,39,Ohio,STATE,39,Ohio
+CPS-INET,2023,,State Recode - CPS-ACS,GESTFIPS,40,Oklahoma,STATE,40,Oklahoma
+CPS-INET,2023,,State Recode - CPS-ACS,GESTFIPS,41,Oregon,STATE,41,Oregon
+CPS-INET,2023,,State Recode - CPS-ACS,GESTFIPS,42,Pennsylvania,STATE,42,Pennsylvania
+CPS-INET,2023,,State Recode - CPS-ACS,GESTFIPS,44,Rhode Island,STATE,44,Rhode Island
+CPS-INET,2023,,State Recode - CPS-ACS,GESTFIPS,45,South Carolina,STATE,45,South Carolina
+CPS-INET,2023,,State Recode - CPS-ACS,GESTFIPS,46,South Dakota,STATE,46,South Dakota
+CPS-INET,2023,,State Recode - CPS-ACS,GESTFIPS,47,Tennessee,STATE,47,Tennessee
+CPS-INET,2023,,State Recode - CPS-ACS,GESTFIPS,48,Texas,STATE,48,Texas
+CPS-INET,2023,,State Recode - CPS-ACS,GESTFIPS,49,Utah,STATE,49,Utah
+CPS-INET,2023,,State Recode - CPS-ACS,GESTFIPS,50,Vermont,STATE,50,Vermont
+CPS-INET,2023,,State Recode - CPS-ACS,GESTFIPS,51,Virginia,STATE,51,Virginia
+CPS-INET,2023,,State Recode - CPS-ACS,GESTFIPS,53,Washington,STATE,53,Washington
+CPS-INET,2023,,State Recode - CPS-ACS,GESTFIPS,54,West Virginia,STATE,54,West Virginia
+CPS-INET,2023,,State Recode - CPS-ACS,GESTFIPS,55,Wisconsin,STATE,55,Wisconsin
+CPS-INET,2023,,State Recode - CPS-ACS,GESTFIPS,56,Wyoming,STATE,56,Wyoming
+HTOPS,202607,,Sex,ESEX,1,Male,SEX,1,Male
+HTOPS,202607,,Sex,ESEX,2,Female,SEX,2,Female
+HTOPS,202607,,Educational Attainment,REDUC,1,Less than grade school,EDUC_ATTAIN,1,Less than High School Diploma or Eq.
+HTOPS,202607,,Educational Attainment,REDUC,2,Less than high school diploma,EDUC_ATTAIN,1,Less than High School Diploma or Eq.
+HTOPS,202607,,Educational Attainment,REDUC,3,High school graduate or equivalent,EDUC_ATTAIN,2,High School Diploma or Eq. 
+HTOPS,202607,,Educational Attainment,REDUC,4,"Some college, no degree",EDUC_ATTAIN,3,Some College or Associate Degree
+HTOPS,202607,,Educational Attainment,REDUC,5,Associate's degree,EDUC_ATTAIN,3,Some College or Associate Degree
+HTOPS,202607,,Educational Attainment,REDUC,6,Bachelor's degree,EDUC_ATTAIN,4,Bachelor's Degree
+HTOPS,202607,,Educational Attainment,REDUC,7,Graduate degree,EDUC_ATTAIN,5,Graduate degree
+HTOPS,202607,,REGION,REGION,1,Northeast,REGION,1,Northeast
+HTOPS,202607,,REGION,REGION,2,Midwest,REGION,2,Midwest
+HTOPS,202607,,REGION,REGION,3,South,REGION,3,South
+HTOPS,202607,,REGION,REGION,4,West,REGION,4,West
+HTOPS,202607,,Worked Last Week,ANYWORK,1,Yes,WRK_LAST_WEEK,1,Yes
+HTOPS,202607,,Worked Last Week,ANYWORK,2,No,WRK_LAST_WEEK,0,No
+HTOPS,202607,,Worked Last Week,ANYWORK,-99,Did not answer,WRK_LAST_WEEK,-999,Did not answer
+HTOPS,202607,,Health insurance - Employer/union,HLTHINS_EMP,1,Selected,HLTHINS_EMP,1,Selected
+HTOPS,202607,,Health insurance - Employer/union,HLTHINS_EMP,2,Not selected,HLTHINS_EMP,2,Not selected
+HTOPS,202607,,Health insurance - Employer/union,HLTHINS_EMP,-99,Did not answer,HLTHINS_EMP,-99,Did not answer
+HTOPS,202607,,Health insurance - Medicare,HLTHINS_MEDICARE,1,Selected,HLTHINS_MEDICARE,1,Selected
+HTOPS,202607,,Health insurance - Medicare,HLTHINS_MEDICARE,2,Not selected,HLTHINS_MEDICARE,2,Not selected
+HTOPS,202607,,Health insurance - Medicare,HLTHINS_MEDICARE,-99,Did not answer,HLTHINS_MEDICARE,-99,Did not answer
+HTOPS,202607,,Health insurance - Medicaid/CHIP,HLTHINS_MEDICAID,1,Selected,HLTHINS_MEDICAID,1,Selected
+HTOPS,202607,,Health insurance - Medicaid/CHIP,HLTHINS_MEDICAID,2,Not selected,HLTHINS_MEDICAID,2,Not selected
+HTOPS,202607,,Health insurance - Medicaid/CHIP,HLTHINS_MEDICAID,-99,Did not answer,HLTHINS_MEDICAID,-99,Did not answer
+HTOPS,202607,,Health insurance - Direct purchase,HLTHINS_PURCH,1,Selected,HLTHINS_PURCH,1,Selected
+HTOPS,202607,,Health insurance - Direct purchase,HLTHINS_PURCH,2,Not selected,HLTHINS_PURCH,2,Not selected
+HTOPS,202607,,Health insurance - Direct purchase,HLTHINS_PURCH,-99,Did not answer,HLTHINS_PURCH,-99,Did not answer
+HTOPS,202607,,Health insurance - VA,HLTHINS_VA,1,Selected,HLTHINS_VA,1,Selected
+HTOPS,202607,,Health insurance - VA,HLTHINS_VA,2,Not selected,HLTHINS_VA,2,Not selected
+HTOPS,202607,,Health insurance - VA,HLTHINS_VA,-99,Did not answer,HLTHINS_VA,-99,Did not answer
+HTOPS,202607,,Health insurance - TRICARE/military,HLTHINS_TRICARE,1,Selected,HLTHINS_TRICARE,1,Selected
+HTOPS,202607,,Health insurance - TRICARE/military,HLTHINS_TRICARE,2,Not selected,HLTHINS_TRICARE,2,Not selected
+HTOPS,202607,,Health insurance - TRICARE/military,HLTHINS_TRICARE,-99,Did not answer,HLTHINS_TRICARE,-99,Did not answer
+HTOPS,202607,,Health insurance - Indian Health Service,HLTHINS_IHS,1,Selected,HLTHINS_IHS,1,Selected
+HTOPS,202607,,Health insurance - Indian Health Service,HLTHINS_IHS,2,Not selected,HLTHINS_IHS,2,Not selected
+HTOPS,202607,,Health insurance - Indian Health Service,HLTHINS_IHS,-99,Did not answer,HLTHINS_IHS,-99,Did not answer
+HTOPS,202607,,Health insurance - Other,HLTHINS_OTH,1,Selected,HLTHINS_OTH,1,Selected
+HTOPS,202607,,Health insurance - Other,HLTHINS_OTH,2,Not selected,HLTHINS_OTH,2,Not selected
+HTOPS,202607,,Health insurance - Other,HLTHINS_OTH,-99,Did not answer,HLTHINS_OTH,-99,Did not answer
+HTOPS,202607,,Health insurance - None,HLTHINS_NO,1,Selected,HLTHINS_NO,1,Selected
+HTOPS,202607,,Health insurance - None,HLTHINS_NO,2,Not selected,HLTHINS_NO,2,Not selected
+HTOPS,202607,,Health insurance - None,HLTHINS_NO,-99,Did not answer,HLTHINS_NO,-99,Did not answer
+HTOPS,202607,,SNAP / Food Stamp benefits,FDBEN_SNAP,1,Selected,FDBEN_SNAP,1,Selected
+HTOPS,202607,,SNAP / Food Stamp benefits,FDBEN_SNAP,2,Not selected,FDBEN_SNAP,2,Not selected
+HTOPS,202607,,SNAP / Food Stamp benefits,FDBEN_SNAP,-99,Did not answer,FDBEN_SNAP,-99,Did not answer
+HTOPS,202605,,Health insurance - Employer/union,HLTHINS_EMP,1,Selected,HLTHINS_EMP,1,Selected
+HTOPS,202605,,Health insurance - Employer/union,HLTHINS_EMP,2,Not selected,HLTHINS_EMP,2,Not selected
+HTOPS,202605,,Health insurance - Employer/union,HLTHINS_EMP,-99,Did not answer,HLTHINS_EMP,-99,Did not answer
+HTOPS,202605,,Health insurance - Medicare,HLTHINS_MEDICARE,1,Selected,HLTHINS_MEDICARE,1,Selected
+HTOPS,202605,,Health insurance - Medicare,HLTHINS_MEDICARE,2,Not selected,HLTHINS_MEDICARE,2,Not selected
+HTOPS,202605,,Health insurance - Medicare,HLTHINS_MEDICARE,-99,Did not answer,HLTHINS_MEDICARE,-99,Did not answer
+HTOPS,202605,,Health insurance - Medicaid/CHIP,HLTHINS_MEDICAID,1,Selected,HLTHINS_MEDICAID,1,Selected
+HTOPS,202605,,Health insurance - Medicaid/CHIP,HLTHINS_MEDICAID,2,Not selected,HLTHINS_MEDICAID,2,Not selected
+HTOPS,202605,,Health insurance - Medicaid/CHIP,HLTHINS_MEDICAID,-99,Did not answer,HLTHINS_MEDICAID,-99,Did not answer
+HTOPS,202605,,Health insurance - Direct purchase,HLTHINS_PURCH,1,Selected,HLTHINS_PURCH,1,Selected
+HTOPS,202605,,Health insurance - Direct purchase,HLTHINS_PURCH,2,Not selected,HLTHINS_PURCH,2,Not selected
+HTOPS,202605,,Health insurance - Direct purchase,HLTHINS_PURCH,-99,Did not answer,HLTHINS_PURCH,-99,Did not answer
+HTOPS,202605,,Health insurance - VA,HLTHINS_VA,1,Selected,HLTHINS_VA,1,Selected
+HTOPS,202605,,Health insurance - VA,HLTHINS_VA,2,Not selected,HLTHINS_VA,2,Not selected
+HTOPS,202605,,Health insurance - VA,HLTHINS_VA,-99,Did not answer,HLTHINS_VA,-99,Did not answer
+HTOPS,202605,,Health insurance - TRICARE/military,HLTHINS_TRICARE,1,Selected,HLTHINS_TRICARE,1,Selected
+HTOPS,202605,,Health insurance - TRICARE/military,HLTHINS_TRICARE,2,Not selected,HLTHINS_TRICARE,2,Not selected
+HTOPS,202605,,Health insurance - TRICARE/military,HLTHINS_TRICARE,-99,Did not answer,HLTHINS_TRICARE,-99,Did not answer
+HTOPS,202605,,Health insurance - Indian Health Service,HLTHINS_IHS,1,Selected,HLTHINS_IHS,1,Selected
+HTOPS,202605,,Health insurance - Indian Health Service,HLTHINS_IHS,2,Not selected,HLTHINS_IHS,2,Not selected
+HTOPS,202605,,Health insurance - Indian Health Service,HLTHINS_IHS,-99,Did not answer,HLTHINS_IHS,-99,Did not answer
+HTOPS,202605,,Health insurance - Other,HLTHINS_OTH,1,Selected,HLTHINS_OTH,1,Selected
+HTOPS,202605,,Health insurance - Other,HLTHINS_OTH,2,Not selected,HLTHINS_OTH,2,Not selected
+HTOPS,202605,,Health insurance - Other,HLTHINS_OTH,-99,Did not answer,HLTHINS_OTH,-99,Did not answer
+HTOPS,202605,,Health insurance - None,HLTHINS_NO,1,Selected,HLTHINS_NO,1,Selected
+HTOPS,202605,,Health insurance - None,HLTHINS_NO,2,Not selected,HLTHINS_NO,2,Not selected
+HTOPS,202605,,Health insurance - None,HLTHINS_NO,-99,Did not answer,HLTHINS_NO,-99,Did not answer
+HTOPS,202605,,SNAP / Food Stamp benefits,FDBEN_SNAP,1,Selected,FDBEN_SNAP,1,Selected
+HTOPS,202605,,SNAP / Food Stamp benefits,FDBEN_SNAP,2,Not selected,FDBEN_SNAP,2,Not selected
+HTOPS,202605,,SNAP / Food Stamp benefits,FDBEN_SNAP,-99,Did not answer,FDBEN_SNAP,-99,Did not answer
+HTOPS,202603,,Health insurance - Employer/union,HLTHINS_EMP,1,Selected,HLTHINS_EMP,1,Selected
+HTOPS,202603,,Health insurance - Employer/union,HLTHINS_EMP,2,Not selected,HLTHINS_EMP,2,Not selected
+HTOPS,202603,,Health insurance - Employer/union,HLTHINS_EMP,-99,Did not answer,HLTHINS_EMP,-99,Did not answer
+HTOPS,202603,,Health insurance - Medicare,HLTHINS_MEDICARE,1,Selected,HLTHINS_MEDICARE,1,Selected
+HTOPS,202603,,Health insurance - Medicare,HLTHINS_MEDICARE,2,Not selected,HLTHINS_MEDICARE,2,Not selected
+HTOPS,202603,,Health insurance - Medicare,HLTHINS_MEDICARE,-99,Did not answer,HLTHINS_MEDICARE,-99,Did not answer
+HTOPS,202603,,Health insurance - Medicaid/CHIP,HLTHINS_MEDICAID,1,Selected,HLTHINS_MEDICAID,1,Selected
+HTOPS,202603,,Health insurance - Medicaid/CHIP,HLTHINS_MEDICAID,2,Not selected,HLTHINS_MEDICAID,2,Not selected
+HTOPS,202603,,Health insurance - Medicaid/CHIP,HLTHINS_MEDICAID,-99,Did not answer,HLTHINS_MEDICAID,-99,Did not answer
+HTOPS,202603,,Health insurance - Direct purchase,HLTHINS_PURCH,1,Selected,HLTHINS_PURCH,1,Selected
+HTOPS,202603,,Health insurance - Direct purchase,HLTHINS_PURCH,2,Not selected,HLTHINS_PURCH,2,Not selected
+HTOPS,202603,,Health insurance - Direct purchase,HLTHINS_PURCH,-99,Did not answer,HLTHINS_PURCH,-99,Did not answer
+HTOPS,202603,,Health insurance - VA,HLTHINS_VA,1,Selected,HLTHINS_VA,1,Selected
+HTOPS,202603,,Health insurance - VA,HLTHINS_VA,2,Not selected,HLTHINS_VA,2,Not selected
+HTOPS,202603,,Health insurance - VA,HLTHINS_VA,-99,Did not answer,HLTHINS_VA,-99,Did not answer
+HTOPS,202603,,Health insurance - TRICARE/military,HLTHINS_TRICARE,1,Selected,HLTHINS_TRICARE,1,Selected
+HTOPS,202603,,Health insurance - TRICARE/military,HLTHINS_TRICARE,2,Not selected,HLTHINS_TRICARE,2,Not selected
+HTOPS,202603,,Health insurance - TRICARE/military,HLTHINS_TRICARE,-99,Did not answer,HLTHINS_TRICARE,-99,Did not answer
+HTOPS,202603,,Health insurance - Indian Health Service,HLTHINS_IHS,1,Selected,HLTHINS_IHS,1,Selected
+HTOPS,202603,,Health insurance - Indian Health Service,HLTHINS_IHS,2,Not selected,HLTHINS_IHS,2,Not selected
+HTOPS,202603,,Health insurance - Indian Health Service,HLTHINS_IHS,-99,Did not answer,HLTHINS_IHS,-99,Did not answer
+HTOPS,202603,,Health insurance - Other,HLTHINS_OTH,1,Selected,HLTHINS_OTH,1,Selected
+HTOPS,202603,,Health insurance - Other,HLTHINS_OTH,2,Not selected,HLTHINS_OTH,2,Not selected
+HTOPS,202603,,Health insurance - Other,HLTHINS_OTH,-99,Did not answer,HLTHINS_OTH,-99,Did not answer
+HTOPS,202603,,Health insurance - None,HLTHINS_NO,1,Selected,HLTHINS_NO,1,Selected
+HTOPS,202603,,Health insurance - None,HLTHINS_NO,2,Not selected,HLTHINS_NO,2,Not selected
+HTOPS,202603,,Health insurance - None,HLTHINS_NO,-99,Did not answer,HLTHINS_NO,-99,Did not answer
+HTOPS,202603,,SNAP / Food Stamp benefits,FDBEN_SNAP,1,Selected,FDBEN_SNAP,1,Selected
+HTOPS,202603,,SNAP / Food Stamp benefits,FDBEN_SNAP,2,Not selected,FDBEN_SNAP,2,Not selected
+HTOPS,202603,,SNAP / Food Stamp benefits,FDBEN_SNAP,-99,Did not answer,FDBEN_SNAP,-99,Did not answer
+HTOPS,202603,,Home ownership,TENURE,1,Owned free and clear,OWN_HOME,1,Home owner
+HTOPS,202603,,Home ownership,TENURE,2,Owned with mortgage or loan,OWN_HOME,1,Home owner
+HTOPS,202603,,Home ownership,TENURE,3,Rented,OWN_HOME,0,Not a home owner
+HTOPS,202603,,Home ownership,TENURE,4,Occupied without payment of rent,OWN_HOME,0,Not a home owner
+HTOPS,202603,,Home ownership,TENURE,-99,Did not answer,OWN_HOME,-99,Did not answer
+HTOPS,202605,,Home ownership,TENURE,1,Owned free and clear,OWN_HOME,1,Home owner
+HTOPS,202605,,Home ownership,TENURE,2,Owned with mortgage or loan,OWN_HOME,1,Home owner
+HTOPS,202605,,Home ownership,TENURE,3,Rented,OWN_HOME,0,Not a home owner
+HTOPS,202605,,Home ownership,TENURE,4,Occupied without payment of rent,OWN_HOME,0,Not a home owner
+HTOPS,202605,,Home ownership,TENURE,-99,Did not answer,OWN_HOME,-99,Did not answer
+HTOPS,202607,,Home ownership,TENURE,1,Owned free and clear,OWN_HOME,1,Home owner
+HTOPS,202607,,Home ownership,TENURE,2,Owned with mortgage or loan,OWN_HOME,1,Home owner
+HTOPS,202607,,Home ownership,TENURE,3,Rented,OWN_HOME,0,Not a home owner
+HTOPS,202607,,Home ownership,TENURE,4,Occupied without payment of rent,OWN_HOME,0,Not a home owner
+HTOPS,202607,,Home ownership,TENURE,-99,Did not answer,OWN_HOME,-99,Did not answer
+HTOPS,202609,,Sex,ESEX,1,Male,SEX,1,Male
+HTOPS,202609,,Sex,ESEX,2,Female,SEX,2,Female
+HTOPS,202609,,Educational Attainment,REDUC,1,Less than grade school,EDUC_ATTAIN,1,Less than High School Diploma or Eq.
+HTOPS,202609,,Educational Attainment,REDUC,2,Less than high school diploma,EDUC_ATTAIN,1,Less than High School Diploma or Eq.
+HTOPS,202609,,Educational Attainment,REDUC,3,High school graduate or equivalent,EDUC_ATTAIN,2,High School Diploma or Eq. 
+HTOPS,202609,,Educational Attainment,REDUC,4,"Some college, no degree",EDUC_ATTAIN,3,Some College or Associate Degree
+HTOPS,202609,,Educational Attainment,REDUC,5,Associate's degree,EDUC_ATTAIN,3,Some College or Associate Degree
+HTOPS,202609,,Educational Attainment,REDUC,6,Bachelor's degree,EDUC_ATTAIN,4,Bachelor's Degree
+HTOPS,202609,,Educational Attainment,REDUC,7,Graduate degree,EDUC_ATTAIN,5,Graduate degree
+HTOPS,202609,,REGION,REGION,1,Northeast,REGION,1,Northeast
+HTOPS,202609,,REGION,REGION,2,Midwest,REGION,2,Midwest
+HTOPS,202609,,REGION,REGION,3,South,REGION,3,South
+HTOPS,202609,,REGION,REGION,4,West,REGION,4,West
+HTOPS,202609,,Worked Last Week,ANYWORK,1,Yes,WRK_LAST_WEEK,1,Yes
+HTOPS,202609,,Worked Last Week,ANYWORK,2,No,WRK_LAST_WEEK,0,No
+HTOPS,202609,,Worked Last Week,ANYWORK,-99,Did not answer,WRK_LAST_WEEK,-999,Did not answer
+HTOPS,202609,,Health insurance - Employer/union,HLTHINS_EMP,1,Selected,HLTHINS_EMP,1,Selected
+HTOPS,202609,,Health insurance - Employer/union,HLTHINS_EMP,2,Not selected,HLTHINS_EMP,2,Not selected
+HTOPS,202609,,Health insurance - Employer/union,HLTHINS_EMP,-99,Did not answer,HLTHINS_EMP,-99,Did not answer
+HTOPS,202609,,Health insurance - Medicare,HLTHINS_MEDICARE,1,Selected,HLTHINS_MEDICARE,1,Selected
+HTOPS,202609,,Health insurance - Medicare,HLTHINS_MEDICARE,2,Not selected,HLTHINS_MEDICARE,2,Not selected
+HTOPS,202609,,Health insurance - Medicare,HLTHINS_MEDICARE,-99,Did not answer,HLTHINS_MEDICARE,-99,Did not answer
+HTOPS,202609,,Health insurance - Medicaid/CHIP,HLTHINS_MEDICAID,1,Selected,HLTHINS_MEDICAID,1,Selected
+HTOPS,202609,,Health insurance - Medicaid/CHIP,HLTHINS_MEDICAID,2,Not selected,HLTHINS_MEDICAID,2,Not selected
+HTOPS,202609,,Health insurance - Medicaid/CHIP,HLTHINS_MEDICAID,-99,Did not answer,HLTHINS_MEDICAID,-99,Did not answer
+HTOPS,202609,,Health insurance - Direct purchase,HLTHINS_PURCH,1,Selected,HLTHINS_PURCH,1,Selected
+HTOPS,202609,,Health insurance - Direct purchase,HLTHINS_PURCH,2,Not selected,HLTHINS_PURCH,2,Not selected
+HTOPS,202609,,Health insurance - Direct purchase,HLTHINS_PURCH,-99,Did not answer,HLTHINS_PURCH,-99,Did not answer
+HTOPS,202609,,Health insurance - VA,HLTHINS_VA,1,Selected,HLTHINS_VA,1,Selected
+HTOPS,202609,,Health insurance - VA,HLTHINS_VA,2,Not selected,HLTHINS_VA,2,Not selected
+HTOPS,202609,,Health insurance - VA,HLTHINS_VA,-99,Did not answer,HLTHINS_VA,-99,Did not answer
+HTOPS,202609,,Health insurance - TRICARE/military,HLTHINS_TRICARE,1,Selected,HLTHINS_TRICARE,1,Selected
+HTOPS,202609,,Health insurance - TRICARE/military,HLTHINS_TRICARE,2,Not selected,HLTHINS_TRICARE,2,Not selected
+HTOPS,202609,,Health insurance - TRICARE/military,HLTHINS_TRICARE,-99,Did not answer,HLTHINS_TRICARE,-99,Did not answer
+HTOPS,202609,,Health insurance - Indian Health Service,HLTHINS_IHS,1,Selected,HLTHINS_IHS,1,Selected
+HTOPS,202609,,Health insurance - Indian Health Service,HLTHINS_IHS,2,Not selected,HLTHINS_IHS,2,Not selected
+HTOPS,202609,,Health insurance - Indian Health Service,HLTHINS_IHS,-99,Did not answer,HLTHINS_IHS,-99,Did not answer
+HTOPS,202609,,Health insurance - Other,HLTHINS_OTH,1,Selected,HLTHINS_OTH,1,Selected
+HTOPS,202609,,Health insurance - Other,HLTHINS_OTH,2,Not selected,HLTHINS_OTH,2,Not selected
+HTOPS,202609,,Health insurance - Other,HLTHINS_OTH,-99,Did not answer,HLTHINS_OTH,-99,Did not answer
+HTOPS,202609,,Health insurance - None,HLTHINS_NO,1,Selected,HLTHINS_NO,1,Selected
+HTOPS,202609,,Health insurance - None,HLTHINS_NO,2,Not selected,HLTHINS_NO,2,Not selected
+HTOPS,202609,,Health insurance - None,HLTHINS_NO,-99,Did not answer,HLTHINS_NO,-99,Did not answer
+HTOPS,202609,,SNAP / Food Stamp benefits,FDBEN_SNAP,1,Selected,FDBEN_SNAP,1,Selected
+HTOPS,202609,,SNAP / Food Stamp benefits,FDBEN_SNAP,2,Not selected,FDBEN_SNAP,2,Not selected
+HTOPS,202609,,SNAP / Food Stamp benefits,FDBEN_SNAP,-99,Did not answer,FDBEN_SNAP,-99,Did not answer
+HTOPS,202609,,Home ownership,TENURE,1,Owned free and clear,OWN_HOME,1,Home owner
+HTOPS,202609,,Home ownership,TENURE,2,Owned with mortgage or loan,OWN_HOME,1,Home owner
+HTOPS,202609,,Home ownership,TENURE,3,Rented,OWN_HOME,0,Not a home owner
+HTOPS,202609,,Home ownership,TENURE,4,Occupied without payment of rent,OWN_HOME,0,Not a home owner
+HTOPS,202609,,Home ownership,TENURE,-99,Did not answer,OWN_HOME,-99,Did not answer

@@ -18,8 +18,8 @@ spec_dir = repo_root / "specs"
 
 vintage = 2024
 
-spec_file_all = spec_dir / "Multi-survey spec categorical.xlsx"
-spec_file_ACS = spec_dir / "ACS spec categorical.xlsx"
+spec_file_all = spec_dir / "Multi-survey spec categorical.csv"
+spec_file_ACS = spec_dir / "ACS spec categorical.csv"
 
 
 def clean_code(value):
@@ -100,15 +100,18 @@ def organize_record_type(record_type, record_spec):
 
 
 # Read the shared spec, then keep only ACS for the selected vintage.
-spec_multi = pd.read_excel(spec_file_all, dtype=object)
-spec_ACS = pd.read_excel(spec_file_ACS, dtype=object)
+spec_multi = pd.read_csv(spec_file_all, dtype=object, encoding="utf-8-sig")
+spec_ACS = pd.read_csv(spec_file_ACS, dtype=object, encoding="utf-8-sig")
 spec = pd.concat([spec_multi, spec_ACS], ignore_index=True)
 spec.columns = spec.columns.str.strip().str.lower()
 
 spec = spec[
     spec["data_source"].astype(str).str.strip().str.upper().eq("ACS")
     & pd.to_numeric(spec["vintage"], errors="coerce").eq(vintage)
-]
+].copy()
+
+# Preserve numeric category codes when reading the text-based specifications.
+spec["recode_value"] = pd.to_numeric(spec["recode_value"], errors="raise")
 spec_record_types = spec["record_type"].str.strip().str.upper()
 data_dir.mkdir(parents=True, exist_ok=True)
 
